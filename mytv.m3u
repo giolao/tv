@@ -228,11 +228,9 @@ http://mag.diamondtv.one:80/unur/rtdVDBNG2z/416133
 
 #EXTINF:-1 tvg-id="4569" tvg-logo="https://i.imgur.com/CMChNM4.png" group-title="THỂ THAO",Sky Sports Premier Leagueᴱᴾᴸ 🇬🇧
 #EXTVLCOPT:network-caching=1000
-http://stream.bottledesk.net/p/AAxBRQEBc2c/index.m3u8
-#http://slayerteam.in.rs:80/play/live.php?mac=00:1A:79:66:0A:2C&stream=83447&extension=ts
-#http://206.212.242.21:8080/live/Cruzvictor148/9354907121/47871.m3u8
-#http://hostengine.live:2086/live/Tkarymom1/Reggine1/53986.ts
-#https://papacito.cfd/m3u/now-545454545/live.m3u8
+#http://stream.bottledesk.net/p/AAxBRQEBc2c/index.m3u8
+https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=qd2MUJx2uKe8vQ1n81yoEA&e=2088940274&scheme=https
+
 
 #EXTINF:-1 tvg-id="SkySportsPremierLeague.uk" tvg-logo="https://i.imgur.com/CMChNM4.png" group-title="THỂ THAO",Sky Sports Premier Leagueᴱᴾᴸ 🇳🇿
 #EXTVLCOPT:network-caching=5000
@@ -276,9 +274,7 @@ http://stream.bottledesk.net/p/AAxBRQEBc2c/index.m3u8
 
 #EXTINF:-1 tvg-id="4576" tvg-logo="https://i.imgur.com/mssdWvm.png" group-title="THỂ THAO",Sky Sports F1 🇬🇧
 #EXTVLCOPT:network-caching=5000
-#http://slayerteam.in.rs:80/play/live.php?mac=00:1A:79:66:0A:2C&stream=83453&extension=ts
-#https://papacito.cfd/m3u/now-545445/live.m3u8
-#http://hostengine.live:2086/live/Tkarymom1/Reggine1/53979.ts
+#https://bl.rutube.ru/livestream/1fd968ce15629416dbc4e45f2b4fcf11/index.m3u8?s=MrQin7S7T60B0aVtIWktUQ&e=2074182008&scheme=https
 http://stream.bottledesk.net/p/AwZGQwwEZA/index.m3u8
 
 #EXTINF:-1 tvg-id="6561" tvg-logo="https://vietsimpletv.ucoz.com/live/logo/skygp.png" group-title="THỂ THAO", Sky Sport MotoGP 🇮🇹
